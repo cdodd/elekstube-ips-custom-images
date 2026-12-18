@@ -1,0 +1,4 @@
+# Generated drafts and caches
+drafts/
+__pycache__/
+*.pyc
