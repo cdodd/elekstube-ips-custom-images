@@ -398,8 +398,8 @@ def gallery(folders, cols=5, gap=12, pad=20):
 GALLERY_ORDER = [
     "nixie-tube", "80s-memphis", "vaporwave-window", "graffiti-chrome-throwup", "christmas-reindeer",
     "lcd-blue-backlit", "graffiti-brick-piece", "split-flap", "dos-text-mode", "80s-sunset-stripes",
-    "arcade-pixel-score", "graffiti-shutter-tag", "vaporwave-glitch", "nixie-aluminium-panel", "90s-slime",
-    "graffiti-stencil", "lcd-dot-matrix-green", "sumi-ink",
+    "arcade-pixel-score", "graffiti-shutter-tag", "hanko-tall-seal", "vaporwave-glitch", "nixie-aluminium-panel",
+    "90s-slime", "graffiti-stencil", "lcd-dot-matrix-green", "sumi-ink",
 ]
 
 

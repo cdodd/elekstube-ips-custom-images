@@ -1,6 +1,6 @@
 # EleksTube IPS custom clock images
 
-Eighteen ready-to-upload image sets for the
+Nineteen ready-to-upload image sets for the
 [EleksTube IPS Classic](https://elekstube.com/products/elekstube-ips-classic) clock, plus a
 small Python toolkit for creating your own.
 
@@ -30,6 +30,7 @@ in the exact 135 × 240 BMP format the clock expects. Download a folder, upload 
 | [`graffiti-chrome-throwup`](#graffiti-chrome-throwup) | Chrome bubble throw-up on a night-time concrete wall |
 | [`graffiti-shutter-tag`](#graffiti-shutter-tag) | Dripping fluorescent tag on a roller shutter |
 | [`graffiti-stencil`](#graffiti-stencil) | Two-colour spray stencil on concrete |
+| [`hanko-tall-seal`](#hanko-tall-seal) | Vermilion Japanese seal stamp on washi paper |
 | [`lcd-blue-backlit`](#lcd-blue-backlit) | Ice-blue 7-segment LCD |
 | [`lcd-dot-matrix-green`](#lcd-dot-matrix-green) | Green 5 × 7 dot matrix |
 | [`nixie-aluminium-panel`](#nixie-aluminium-panel) | Nixie tube in a brushed aluminium panel |
@@ -41,8 +42,8 @@ in the exact 135 × 240 BMP format the clock expects. Download a folder, upload 
 
 A note on dark and bright sets: the IPS Classic shows each panel through a reflective
 prism. Black areas vanish, so digits on a dark background seem to float. Bright,
-full-bleed sets (`graffiti-brick-piece`, `graffiti-stencil`, `nixie-aluminium-panel`,
-`sumi-ink`, `vaporwave-window`) show the whole panel rectangle instead.
+full-bleed sets (`graffiti-brick-piece`, `graffiti-stencil`, `hanko-tall-seal`,
+`nixie-aluminium-panel`, `sumi-ink`, `vaporwave-window`) show the whole panel rectangle instead.
 
 ### 80s-memphis
 
@@ -111,6 +112,14 @@ Black stencil digits with bridges, sprayed over an offset red layer on pale conc
 painted-out patches. Bright, full-bleed.
 
 ![graffiti-stencil](docs/previews/graffiti-stencil.png)
+
+### hanko-tall-seal
+
+A tall vermilion seal stamped on cream washi paper, with the kanji numeral and the digit
+carved out of it (日 and 月 on the date and month tiles). Each tube's seal is tilted slightly,
+as if stamped by hand. Bright, full-bleed.
+
+![hanko-tall-seal](docs/previews/hanko-tall-seal.png)
 
 ### lcd-blue-backlit
 
