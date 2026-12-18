@@ -16,7 +16,8 @@ GitHub: `README.md` is the front page, with a gallery of every set.
 | `README.md` | Front page: gallery, one section per set (heading, one-line description, demo sheet), upload steps, how to make your own |
 | `CLAUDE.md` | One line, `@AGENTS.md`, so Claude Code versions that only read CLAUDE.md pick up this file. Keep instructions here in AGENTS.md. |
 | `tools/clockkit.py` | Toolkit and CLI: `render` a theme to drafts, `save` a draft to `sets/` (also writes its README preview and rebuilds the gallery), `check` a folder's format, `sheets` to rebuild the README images, `fonts` to test-render fonts |
-| `tools/themes/vaporwave.py` | The one theme kept in the repo: the worked example. Its options C and D are `sets/vaporwave-window` and `sets/vaporwave-glitch` (re-rendering reproduces them byte-for-byte). New themes go in `tools/themes/` too. |
+| `tools/themes/vaporwave.py` | The worked example. Its options C and D are `sets/vaporwave-window` and `sets/vaporwave-glitch` (re-rendering reproduces them byte-for-byte). |
+| `tools/themes/*.py` | The theme behind every set, plus options that weren't saved (`art_deco`, `cosmos`). Each docstring lists its saved sets, and re-rendering reproduces every set byte-for-byte. New themes go here too. |
 | `tools/ips_bmp.py` | Writes the exact BMP format below (`save_ips_bmp(image_or_path, dst)`) |
 | `drafts/<theme>/<option>/` | Generated draft sets with previews in `drafts/<theme>/previews/`. Git-ignored, not shared. |
 | `requirements.txt` | Pillow, numpy, scipy (optional) |
@@ -24,10 +25,11 @@ GitHub: `README.md` is the front page, with a gallery of every set.
 Not in the repo, on purpose:
 - **Fonts.** No font files are shipped. `FONTS` in `clockkit.py` names fonts installed on
   the author's Linux machine (URW base35, DejaVu, Noto CJK, Fira Sans and Roboto in
-  `~/.fonts`). Themes may use any installed `.ttf`/`.otf` path.
+  `~/.fonts`). Themes may use any installed `.ttf`/`.otf` path. `art_deco.py` and
+  `retro_computer.py` options Q–T (which include the two Nixie sets) load OFL Google Fonts
+  from a `tools/fonts/` folder that isn't in the repo, so they need those fonts downloaded first.
 - **The vendor upload tool** (`EleksTube IPS.exe`) and the vendor's own images. Users get
   the tool from EleksTube. How it works is documented below.
-- **The theme files** for sets other than the vaporwave ones. Those sets exist only as BMPs.
 
 ### Adding a set
 

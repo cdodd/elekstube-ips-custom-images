@@ -1,6 +1,8 @@
 """Realistic graffiti theme: spray-painted digits on real-looking walls.
 
 Render: python3 tools/clockkit.py render tools/themes/graffiti.py [OPTION ...]
+Saved sets: A -> sets/graffiti-brick-piece/, B -> sets/graffiti-chrome-throwup/,
+C -> sets/graffiti-stencil/, D -> sets/graffiti-shutter-tag/
 
 No graffiti font is installed, so the lettering is built from bold fonts: warped,
 fattened into bubbles, outlined, extruded, then sprayed (soft edges, overspray
