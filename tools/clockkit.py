@@ -396,9 +396,10 @@ def gallery(folders, cols=5, gap=12, pad=20):
 
 # Order of sets in docs/gallery.png (neighbours contrast); sets not listed go at the end.
 GALLERY_ORDER = [
-    "nixie-tube", "80s-memphis", "vaporwave-window", "christmas-reindeer", "lcd-blue-backlit",
-    "90s-wordart", "dos-text-mode", "80s-sunset-stripes", "arcade-pixel-score", "90s-paper-cup",
-    "vaporwave-glitch", "nixie-aluminium-panel", "90s-slime", "christmas-sweater", "lcd-dot-matrix-green",
+    "nixie-tube", "80s-memphis", "vaporwave-window", "graffiti-chrome-throwup", "christmas-reindeer",
+    "lcd-blue-backlit", "graffiti-brick-piece", "90s-wordart", "dos-text-mode", "80s-sunset-stripes",
+    "arcade-pixel-score", "90s-paper-cup", "graffiti-shutter-tag", "vaporwave-glitch", "nixie-aluminium-panel",
+    "90s-slime", "graffiti-stencil", "christmas-sweater", "lcd-dot-matrix-green",
 ]
 
 

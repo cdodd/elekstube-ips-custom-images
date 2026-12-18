@@ -1,6 +1,6 @@
 # EleksTube IPS custom clock images
 
-Fifteen ready-to-upload image sets for the
+Nineteen ready-to-upload image sets for the
 [EleksTube IPS Classic](https://elekstube.com/products/elekstube-ips-classic) clock, plus a
 small Python toolkit for creating your own.
 
@@ -29,6 +29,10 @@ in the exact 135 × 240 BMP format the clock expects. Download a folder, upload 
 | [`christmas-reindeer`](#christmas-reindeer) | Knitted jumper with a reindeer band |
 | [`christmas-sweater`](#christmas-sweater) | Red knitted sweater |
 | [`dos-text-mode`](#dos-text-mode) | Blue text-mode window |
+| [`graffiti-brick-piece`](#graffiti-brick-piece) | Spray-painted bubble piece on a brick wall |
+| [`graffiti-chrome-throwup`](#graffiti-chrome-throwup) | Chrome bubble throw-up on a night-time concrete wall |
+| [`graffiti-shutter-tag`](#graffiti-shutter-tag) | Dripping fluorescent tag on a roller shutter |
+| [`graffiti-stencil`](#graffiti-stencil) | Two-colour spray stencil on concrete |
 | [`lcd-blue-backlit`](#lcd-blue-backlit) | Ice-blue 7-segment LCD |
 | [`lcd-dot-matrix-green`](#lcd-dot-matrix-green) | Green 5 × 7 dot matrix |
 | [`nixie-aluminium-panel`](#nixie-aluminium-panel) | Nixie tube in a brushed aluminium panel |
@@ -38,8 +42,8 @@ in the exact 135 × 240 BMP format the clock expects. Download a folder, upload 
 
 A note on dark and bright sets: the IPS Classic shows each panel through a reflective
 prism. Black areas vanish, so digits on a dark background seem to float. Bright,
-full-bleed sets (`90s-paper-cup`, `nixie-aluminium-panel`, `vaporwave-window`) show the
-whole panel rectangle instead.
+full-bleed sets (`90s-paper-cup`, `graffiti-brick-piece`, `graffiti-stencil`,
+`nixie-aluminium-panel`, `vaporwave-window`) show the whole panel rectangle instead.
 
 ### 80s-memphis
 
@@ -99,6 +103,34 @@ Blue text-mode window with a double-line border, menu and "F1 Help" bars, and wh
 block-character digits with a drop shadow, on a dark dotted desktop.
 
 ![dos-text-mode](docs/previews/dos-text-mode.png)
+
+### graffiti-brick-piece
+
+A spray-painted bubble piece on a red brick wall: a yellow-to-pink fade with a black outline,
+a purple 3D block, a white outer line, highlights and paint drips. Bright, full-bleed.
+
+![graffiti-brick-piece](docs/previews/graffiti-brick-piece.png)
+
+### graffiti-chrome-throwup
+
+Chrome bubble digits with a black outline over a purple cloud and drips, on a dark concrete
+wall lit from above.
+
+![graffiti-chrome-throwup](docs/previews/graffiti-chrome-throwup.png)
+
+### graffiti-shutter-tag
+
+A fast italic tag in fluorescent yellow and hot pink, with long paint runs, on a dark
+ribbed roller shutter.
+
+![graffiti-shutter-tag](docs/previews/graffiti-shutter-tag.png)
+
+### graffiti-stencil
+
+Black stencil digits with bridges, sprayed over an offset red layer on pale concrete with
+painted-out patches. Bright, full-bleed.
+
+![graffiti-stencil](docs/previews/graffiti-stencil.png)
 
 ### lcd-blue-backlit
 
