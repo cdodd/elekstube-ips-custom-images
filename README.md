@@ -1,6 +1,6 @@
 # EleksTube IPS custom clock images
 
-Sixteen ready-to-upload image sets for the
+Eighteen ready-to-upload image sets for the
 [EleksTube IPS Classic](https://elekstube.com/products/elekstube-ips-classic) clock, plus a
 small Python toolkit for creating your own.
 
@@ -34,13 +34,15 @@ in the exact 135 × 240 BMP format the clock expects. Download a folder, upload 
 | [`lcd-dot-matrix-green`](#lcd-dot-matrix-green) | Green 5 × 7 dot matrix |
 | [`nixie-aluminium-panel`](#nixie-aluminium-panel) | Nixie tube in a brushed aluminium panel |
 | [`nixie-tube`](#nixie-tube) | Nixie tube with binary neon lamps |
+| [`split-flap`](#split-flap) | Mechanical flip-clock cards |
+| [`sumi-ink`](#sumi-ink) | Brush-ink digits on washi paper with a red seal |
 | [`vaporwave-glitch`](#vaporwave-glitch) | RGB-split VHS glitch |
 | [`vaporwave-window`](#vaporwave-window) | Pastel 90s desktop window |
 
 A note on dark and bright sets: the IPS Classic shows each panel through a reflective
 prism. Black areas vanish, so digits on a dark background seem to float. Bright,
 full-bleed sets (`graffiti-brick-piece`, `graffiti-stencil`, `nixie-aluminium-panel`,
-`vaporwave-window`) show the whole panel rectangle instead.
+`sumi-ink`, `vaporwave-window`) show the whole panel rectangle instead.
 
 ### 80s-memphis
 
@@ -135,6 +137,21 @@ A glowing orange IN-14-style Nixie numeral with the unlit cathodes behind it, ov
 neon lamps and chrome toggles that show the digit in binary, on black.
 
 ![nixie-tube](docs/previews/nixie-tube.png)
+
+### split-flap
+
+Off-white digits on charcoal flip-clock cards, split across the middle by a hinge with
+metal pins, on black.
+
+![split-flap](docs/previews/split-flap.png)
+
+### sumi-ink
+
+Rough-edged black ink digits on cream washi paper, over a faint brushed ensō circle, with a
+red seal in the corner carved with the Japanese numeral (日 and 月 on the date and month
+tiles). Bright, full-bleed.
+
+![sumi-ink](docs/previews/sumi-ink.png)
 
 ### vaporwave-glitch
 
