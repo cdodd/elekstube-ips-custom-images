@@ -1,6 +1,6 @@
 # EleksTube IPS custom clock images
 
-Nineteen ready-to-upload image sets for the
+Twenty ready-to-upload image sets for the
 [EleksTube IPS Classic](https://elekstube.com/products/elekstube-ips-classic) clock, plus a
 small Python toolkit for creating your own.
 
@@ -24,6 +24,7 @@ in the exact 135 × 240 BMP format the clock expects. Download a folder, upload 
 | [`80s-sunset-stripes`](#80s-sunset-stripes) | Italic digits filled with sunset stripes |
 | [`90s-slime`](#90s-slime) | Dripping green slime |
 | [`arcade-pixel-score`](#arcade-pixel-score) | Pixel score digits with arcade sprites |
+| [`art-deco-gilt-lacquer`](#art-deco-gilt-lacquer) | Raised gold deco digits on black lacquer |
 | [`christmas-reindeer`](#christmas-reindeer) | Knitted jumper with a reindeer band |
 | [`dos-text-mode`](#dos-text-mode) | Blue text-mode window |
 | [`graffiti-brick-piece`](#graffiti-brick-piece) | Spray-painted bubble piece on a brick wall |
@@ -70,6 +71,13 @@ Chunky yellow-to-orange pixel score digits on a grid that lines up across tubes.
 digit is a pellet row with a chomper or a ghost.
 
 ![arcade-pixel-score](docs/previews/arcade-pixel-score.png)
+
+### art-deco-gilt-lacquer
+
+Tall Didone digits in raised, polished gold on black lacquer, inside a stepped gilt frame
+with sunburst fans above and below.
+
+![art-deco-gilt-lacquer](docs/previews/art-deco-gilt-lacquer.png)
 
 ### christmas-reindeer
 

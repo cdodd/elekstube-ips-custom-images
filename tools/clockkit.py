@@ -399,7 +399,7 @@ GALLERY_ORDER = [
     "nixie-tube", "80s-memphis", "vaporwave-window", "graffiti-chrome-throwup", "christmas-reindeer",
     "lcd-blue-backlit", "graffiti-brick-piece", "split-flap", "dos-text-mode", "80s-sunset-stripes",
     "arcade-pixel-score", "graffiti-shutter-tag", "hanko-tall-seal", "vaporwave-glitch", "nixie-aluminium-panel",
-    "90s-slime", "graffiti-stencil", "lcd-dot-matrix-green", "sumi-ink",
+    "90s-slime", "graffiti-stencil", "art-deco-gilt-lacquer", "lcd-dot-matrix-green", "sumi-ink",
 ]
 
 
