@@ -1,7 +1,7 @@
 """Christmas theme: nine options (A-D first round, E-H second, I a second jumper).
 
 Render: python3 tools/clockkit.py render tools/themes/christmas.py [OPTION ...]
-Saved sets: D -> sets/christmas-sweater/, I -> sets/christmas-reindeer/
+Saved sets: I -> sets/christmas-reindeer/
 """
 import math
 import random

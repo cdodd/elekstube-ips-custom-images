@@ -1,6 +1,6 @@
 # EleksTube IPS custom clock images
 
-Nineteen ready-to-upload image sets for the
+Sixteen ready-to-upload image sets for the
 [EleksTube IPS Classic](https://elekstube.com/products/elekstube-ips-classic) clock, plus a
 small Python toolkit for creating your own.
 
@@ -22,12 +22,9 @@ in the exact 135 × 240 BMP format the clock expects. Download a folder, upload 
 |-----|-------|
 | [`80s-memphis`](#80s-memphis) | Yellow geometric digits, Memphis-design confetti |
 | [`80s-sunset-stripes`](#80s-sunset-stripes) | Italic digits filled with sunset stripes |
-| [`90s-paper-cup`](#90s-paper-cup) | Teal brush stroke and purple squiggle |
 | [`90s-slime`](#90s-slime) | Dripping green slime |
-| [`90s-wordart`](#90s-wordart) | Rainbow WordArt on a starfield |
 | [`arcade-pixel-score`](#arcade-pixel-score) | Pixel score digits with arcade sprites |
 | [`christmas-reindeer`](#christmas-reindeer) | Knitted jumper with a reindeer band |
-| [`christmas-sweater`](#christmas-sweater) | Red knitted sweater |
 | [`dos-text-mode`](#dos-text-mode) | Blue text-mode window |
 | [`graffiti-brick-piece`](#graffiti-brick-piece) | Spray-painted bubble piece on a brick wall |
 | [`graffiti-chrome-throwup`](#graffiti-chrome-throwup) | Chrome bubble throw-up on a night-time concrete wall |
@@ -42,8 +39,8 @@ in the exact 135 × 240 BMP format the clock expects. Download a folder, upload 
 
 A note on dark and bright sets: the IPS Classic shows each panel through a reflective
 prism. Black areas vanish, so digits on a dark background seem to float. Bright,
-full-bleed sets (`90s-paper-cup`, `graffiti-brick-piece`, `graffiti-stencil`,
-`nixie-aluminium-panel`, `vaporwave-window`) show the whole panel rectangle instead.
+full-bleed sets (`graffiti-brick-piece`, `graffiti-stencil`, `nixie-aluminium-panel`,
+`vaporwave-window`) show the whole panel rectangle instead.
 
 ### 80s-memphis
 
@@ -58,24 +55,11 @@ band behind them lines up from tube to tube.
 
 ![80s-sunset-stripes](docs/previews/80s-sunset-stripes.png)
 
-### 90s-paper-cup
-
-Dark purple slanted digits over a teal brush stroke and a purple squiggle on off-white. Bright, full-bleed.
-
-![90s-paper-cup](docs/previews/90s-paper-cup.png)
-
 ### 90s-slime
 
 Glossy green dripping slime digits and a slime puddle along the bottom, on dark purple.
 
 ![90s-slime](docs/previews/90s-slime.png)
-
-### 90s-wordart
-
-Rainbow WordArt digits with a blue 3D extrusion on a tiled starfield, with an
-"under construction" hazard stripe along the bottom.
-
-![90s-wordart](docs/previews/90s-wordart.png)
 
 ### arcade-pixel-score
 
@@ -90,12 +74,6 @@ Green knitted jumper with a red reindeer band and a zig-zag hem, red digits outl
 white, and red felt patches for date and month.
 
 ![christmas-reindeer](docs/previews/christmas-reindeer.png)
-
-### christmas-sweater
-
-Red knitted sweater with felt-patch date and month tiles.
-
-![christmas-sweater](docs/previews/christmas-sweater.png)
 
 ### dos-text-mode
 

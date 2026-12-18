@@ -4,8 +4,7 @@ Render: python3 tools/clockkit.py render tools/themes/retro_80s_90s.py [OPTION .
 
 A and B are 80s (Memphis shapes, retro sunset stripes); C, D and E are 90s
 (paper-cup brush stroke, slime, WordArt with a tiled star background).
-Saved sets: A -> sets/80s-memphis/, B -> sets/80s-sunset-stripes/, C -> sets/90s-paper-cup/,
-D -> sets/90s-slime/, E -> sets/90s-wordart/
+Saved sets: A -> sets/80s-memphis/, B -> sets/80s-sunset-stripes/, D -> sets/90s-slime/
 """
 import math
 import random
