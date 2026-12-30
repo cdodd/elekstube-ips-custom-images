@@ -1,13 +1,14 @@
 """Hanko theme: Japanese square-seal digits on the washi paper of sets/sumi-ink.
 
 Render: python3 tools/clockkit.py render tools/themes/hanko.py [OPTION ...]
-Saved sets: D -> sets/hanko-tall-seal/
+Saved sets: E -> sets/hanko-tall-seal/
 Shares its paper, warp and noise helpers with sampler.py (option C, sets/sumi-ink).
 
 A  hakubun      big vermilion square seal with the digit carved out, brush-ink kanji below
 B  shubun       raised red digit inside a red square border, brush-ink kanji above
 C  seal-script  digit stretched to fill the square like seal script, carved frame, small round kanji seal
 D  tall-seal    tall rectangular seal with the kanji and digit both carved out (biggest digits), even ink
+E  tall-seal-black  D on pure black: paper shows only through the carving and specks, not around the seal
 """
 import os
 import random
@@ -63,10 +64,14 @@ def rotate(a, deg, center):
     return np.asarray(im.rotate(deg, Image.BICUBIC, center=center), np.float32) / 255
 
 
+def rough_edges(a, seed, k=1.0):
+    return warp(ndimage.gaussian_filter(a, 1.0), seed, 3.5 * k, ((14, 1.0), (36, 0.5), (90, 0.25)))
+
+
 def impression(a, seed, k=1.0, flat=False):
     """Turn a clean seal alpha into a hand-pressed stamp: rough edges, uneven ink, specks.
     flat=True keeps the edges and specks but drops the cloudy uneven pressure."""
-    a = warp(ndimage.gaussian_filter(a, 1.0), seed, 3.5 * k, ((14, 1.0), (36, 0.5), (90, 0.25)))
+    a = rough_edges(a, seed, k)
     if flat:
         cov = 1.0
     else:
@@ -169,7 +174,7 @@ def opt_c(tile):
 
 # ---------- D: tall seal (kanji over digit, both carved) ----------
 
-def opt_d(tile):
+def tall_seal(tile, black=False):
     seed = 700 + tile_seed(tile)
     k = fx(tile)
     img = paper()
@@ -179,8 +184,26 @@ def opt_d(tile):
     dc = (c[0], box[1] + 250 + (sh - 250) / 2 - 10)
     g = arr(glyph(tile, SERIF_CJK_B, sw * (0.92 if is_label(tile) else 0.76), (sh - 290) * (0.62 if is_label(tile) else 0.94), dc))[..., 0]
     seal = np.clip(rect(box, 26) - kan - g, 0, 1)
-    img = stamp(img, rotate(seal, tilt(tile, 4, 1.2), c), seed, k, flat=True)
-    return to_image(noise(img, 0.012, seed=tile_seed(tile)))
+    deg = tilt(tile, 4, 1.2)
+    if black:                                           # keep the paper only inside the seal's own outline
+        outline = rough_edges(rotate(rect(box, 26), deg, c), seed, k)
+        inside = np.clip((ndimage.gaussian_filter(outline, 3) - 0.75) * 4, 0, 1)   # inset, so no cream fringe
+        img = img * inside[..., None]
+    img = stamp(img, rotate(seal, deg, c), seed, k, flat=True)
+    out = noise(img, 0.012, seed=tile_seed(tile))
+    if black:                                           # no grain on the black
+        out = img + (out - img) * outline[..., None]
+    return to_image(out)
+
+
+def opt_d(tile):
+    return tall_seal(tile)
+
+
+# ---------- E: tall seal on pure black ----------
+
+def opt_e(tile):
+    return tall_seal(tile, black=True)
 
 
 OPTIONS = {
@@ -188,4 +211,5 @@ OPTIONS = {
     "B-shubun": opt_b,
     "C-seal-script": opt_c,
     "D-tall-seal": opt_d,
+    "E-tall-seal-black": opt_e,
 }
